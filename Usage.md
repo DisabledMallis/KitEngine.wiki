@@ -15,3 +15,12 @@ The fourth item (another oak sign, yes I know) is used for the replace inventory
 
 ## Finishing & Snapshots
 Alright! your kit is nearly complete! Now all you have to do is determine if you have everything in your inventory ready for a 'snapshot'. An 'Inventory Snapshot' will take all of the items in your inventory **_exactly how they are_**, the exact same slots, damage values, enchantments, everything. If you don't think your inventory is ready for this, you can simply close the '/savekit' GUI, fix up your inventory and then return to your previous work by using the '/savekit' command. as long as you didn't cancel, your previous work should still be there. After your inventory is ready, click the fifth item in the '/savekit' GUI. In doing so, the snapshot of your inventory is saved in a file located at '/plugins/KitEngine/Kits/<kitname>' along with all of the settings set in the '/savekit' GUI.
+
+# Acquiring a Kit
+Acquiring a kit is as easy as stubbing your toe, while this is a terrible analogy that probably made you not want to use this plugin, it is very user friendly and easy to understand.
+
+## /kit command
+the /kit command can be used in 2 ways, '/kit' alone, or '/kit <kit name>'. The '/kit' command by itself will trigger a GUI where users can choose the kit they would like to use. The GUI will only show kits the player has permissions to use. Next they simply select a kit and go on with their day.
+
+## /kits command
+this command just lists the kits the player has access to, nothing else.

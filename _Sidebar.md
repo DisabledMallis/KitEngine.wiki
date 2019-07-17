@@ -4,3 +4,4 @@
   * [Creating a Kit](https://github.com/DisabledMallis/KitEngine/wiki/Usage#creating-a-kit)
   * [Acquiring a Kit](https://github.com/DisabledMallis/KitEngine/wiki/Usage#acquiring-a-kit)
 * [Permission list](https://github.com/DisabledMallis/KitEngine/wiki/Permissions)
+* [Developer API](https://github.com/DisabledMallis/KitEngine/wiki/Developer-API)

@@ -13,7 +13,7 @@ There are 2 very efficient ways of completing this task. One class you have acce
 ## KitBuilder
 The beauty of the KitBuilder class really shows when you want to just create a kit as fast as possible, you can create an entire kit with **a single line of code!** This line might look something like so, `KitData kd = api.createKit().add(new ItemStack(Material.DIAMOND_SWORD)).setIcon(Material.DIAMOND_BLOCK).setReplacing(false).build()`. This one like of code will create a kit with a diamond sword, a diamond block icon for the /kit gui, and this kit will add to the player's inventory instead of replacing. it will also return with a 'KitData' class so you can use those methods in your kit.
 
-# Giving a kit programmatically
+## Giving a kit programmatically
 Assuming you've read the previous section, you now should have access to a 'KitData' variable.
 With this you can do 3 main things, Modify the kit, Delete the kit, and give it to a player.
 

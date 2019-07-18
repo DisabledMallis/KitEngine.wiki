@@ -10,6 +10,9 @@ The second item in the GUI (an oak sign) is used to set the name. Once a name is
 ## Setting an Icon
 The third item in the GUI (usually another oak sign) is used to set the icon. Just like setting the name, you will set the icon via chat. Icons are any 'material', view [this link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for a list of 'materials'
 
+## Setting a price
+If you have Vault installed, you will be able to set a price for the kit. Just click the sign that is for setting the price
+
 ## Replacing inventories
 The fourth item (another oak sign, yes I know) is used for the replace inventory toggle. If this toggle is set on, the next time someone acquires the kit everything will be removed from their current inventory and replaced with the exact slots set in the inventory snapshot (view below for information on that), otherwise they will be added to their current inventory.
 

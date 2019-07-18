@@ -1,5 +1,5 @@
 # Before we start
-Installing KitEngine for your server is easy! Just make sure your server software supports the 1.14 bukkit api.
+Installing KitEngine for your server is easy! Just make sure your server software supports the bukkit api.
 
 # Installing
 1. Download the latest version of KitEngine from Spigot or the Github releases.

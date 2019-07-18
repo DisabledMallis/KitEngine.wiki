@@ -23,7 +23,7 @@ Alright! your kit is nearly complete! Now all you have to do is determine if you
 Acquiring a kit is as easy as stubbing your toe, while this is a terrible analogy that probably made you not want to use this plugin, it is very user friendly and easy to understand.
 
 ## /kit command
-the /kit command can be used in 2 ways, '/kit' alone, or '/kit <kit name>'. The '/kit' command by itself will trigger a GUI where users can choose the kit they would like to use. The GUI will only show kits the player has permissions to use. Next they simply select a kit and go on with their day.
+the /kit command can be used as '/kit <kit name>'. This will give them the kit they specified
 
 ## /kits command
-this command just lists the kits the player has access to, nothing else.
+This command opens a GUI where players can pick a kit. Kits they have access to are the only kits that will show.
